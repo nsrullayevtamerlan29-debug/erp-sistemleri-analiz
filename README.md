@@ -117,6 +117,17 @@ Bir şirkət ERP sistemi seçəndə ilk sual belədir: **hansı modul nə iş g�
 - [CRM sistemlərinin analizi](https://github.com/nsrullayevtamerlan29-debug/crm-sistemleri-analiz): 13 CRM tipi, 16 konsept, interaktiv demo
 - [Dashboard tiplərinin analizi](https://github.com/nsrullayevtamerlan29-debug/dashboard-tipleri-analiz): 16 dashboard tipi, 18 konsept, VoT GRAft ERP təqdimatı
 
+## Müəllif və təhsil
+**Tamerlan Nəsrullayev**: VOT Agency-nin qurucusu və rəhbəri. Komandası ilə bizneslər üçün rəqəmsal sistemlər, AI avtomatlaşdırma və sosial media həlləri hazırlayır.
+
+| Təhsil | İstiqamət | Dövr |
+|---|---|---|
+| **ELLIN MMC** | Proqramlaşdırma, Fullstack (Frontend və Backend): HTML/CSS, JavaScript, React, C#/.NET, REST API, SQL | 2026, davam edir |
+| **Div Academy** | IT Business Analysis: SDLC, Agile/Scrum, tələblərin toplanması, BPMN, UML, Jira, SQL | 2026, davam edir |
+| **Şəki Dövlət Texniki Kolleci** | Nəqliyyat vasitələrinin texniki istismarı | 2022 – 2025 |
+
+**Hakatonlar:** Sənaye 4.0 Hakatonu (4SİM, 2026): [TƏHVİL](https://github.com/nsrullayevtamerlan29-debug/hacaton-senaye), zavod üçün AI növbə təhvili · Openwave Açıq İnnovasiya Proqramı: komanda kapitanı
+
 ## Biznesiniz üçün belə bir sistem lazımdır?
 Komandamla birlikdə biznesinizin necə işlədiyini öyrənir, ehtiyacı müəyyən edir və işinizi asanlaşdıran rəqəmsal həll qururuq.
 **Tamerlan Nəsrullayev**, VOT Agency · [LinkedIn](https://www.linkedin.com/in/tamerlan-nesrullayev-7a6707351) · [GitHub](https://github.com/nsrullayevtamerlan29-debug) · [votagency.info.az](https://www.votagency.info.az)
