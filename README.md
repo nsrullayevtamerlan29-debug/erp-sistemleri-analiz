@@ -1,11 +1,16 @@
 <h1 align="center">VOT GRAFT · ERP sistemlərinin analizi və konsept dizaynı</h1>
 
 <p align="center"><b>13 ERP tipinin müqayisə matrisi + 16 idarəetmə paneli konsepti</b><br>
-Müəllif: Tamerlan Nəsrullayev · VOT Agency · Şəki & Bakı</p>
+Tamerlan Nəsrullayev və VOT Agency komandası · Şəki & Bakı</p>
 
 <p align="center"><img src="vizuallar/09-vahid-erp-butun-moduller.jpg" width="900" alt="VOT GRAFT Unified ERP: bütün modullar bir ekranda"></p>
 
 ---
+
+## Biz nə edirik?
+**VOT Agency** olaraq komandamla biznes sahiblərinin gündəlik işini asanlaşdıran **rəqəmsal sistemlər** hazırlayırıq: ERP, CRM, idarəetmə panelləri və avtomatlaşdırma. ERP şirkətin bütün şöbələrini (maliyyə, anbar, HR, satış, istehsal) bir sistemdə birləşdirir. Sahibkar hər şeyi bir yerdən görür, qərarı tez verir, biznes daha tez böyüyür.
+
+Bu repo həmin işin **analiz və dizayn mərhələsidir**. Bu analizlər üzərində **VoT GRAft ERP** adlı vahid sistem konsepti də hazırlamışıq: Qlobal Dashboard, CRM, Multi-Biznes paneli və Korporativ ERP ([təqdimat](https://github.com/nsrullayevtamerlan29-debug/dashboard-tipleri-analiz#vot-graft-erp-vahid-sistem-ideyası)).
 
 ## Bu layihə nədir?
 Bir şirkət ERP sistemi seçəndə ilk sual belədir: **hansı modul nə iş görür, kimə lazımdır və bazarda hansı platformalar var?** Bu repoda iki iş var:
@@ -108,6 +113,10 @@ Bir şirkət ERP sistemi seçəndə ilk sual belədir: **hansı modul nə iş g�
 | [`vizuallar/`](vizuallar/) | Konsept dizaynlar: veb üçün yüngül JPG |
 | [`vizuallar/orijinal/`](vizuallar/orijinal/) | Eyni dizaynlar: tam ölçülü PNG (2752–2816 × 1536) |
 
-## Müəllif
-**Tamerlan Nəsrullayev**: VOT Agency-nin qurucusu, AI avtomatlaşdırma və biznes analizi.
-[LinkedIn](https://www.linkedin.com/in/tamerlan-nesrullayev-7a6707351) · [GitHub](https://github.com/nsrullayevtamerlan29-debug) · [votagency.info.az](https://www.votagency.info.az)
+## Əlaqəli layihələr
+- [CRM sistemlərinin analizi](https://github.com/nsrullayevtamerlan29-debug/crm-sistemleri-analiz): 13 CRM tipi, 16 konsept, interaktiv demo
+- [Dashboard tiplərinin analizi](https://github.com/nsrullayevtamerlan29-debug/dashboard-tipleri-analiz): 16 dashboard tipi, 18 konsept, VoT GRAft ERP təqdimatı
+
+## Biznesiniz üçün belə bir sistem lazımdır?
+Komandamla birlikdə biznesinizin necə işlədiyini öyrənir, ehtiyacı müəyyən edir və işinizi asanlaşdıran rəqəmsal həll qururuq.
+**Tamerlan Nəsrullayev**, VOT Agency · [LinkedIn](https://www.linkedin.com/in/tamerlan-nesrullayev-7a6707351) · [GitHub](https://github.com/nsrullayevtamerlan29-debug) · [votagency.info.az](https://www.votagency.info.az)
